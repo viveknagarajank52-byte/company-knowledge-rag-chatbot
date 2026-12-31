@@ -146,6 +146,13 @@ The ingestion module can also be run from a terminal:
 python rag.py path/to/document.pdf
 ```
 
+## Sample Output
+
+The screenshot below shows a PDF uploaded to the app and a question answered
+using retrieved document context.
+
+![Company Knowledge Chatbot sample output](assets/sample-output.png)
+
 ## Chunking and Retrieval Tuning
 
 The current settings are in `rag.py`:
